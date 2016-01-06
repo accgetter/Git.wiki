@@ -1,5 +1,5 @@
-### httpsプロトコルでclone
-
+## clone
+### httpsプロトコル
 ex)
 ```
 git clone https://github.com/[リポジトリ名]/[プロジェクト名].git
